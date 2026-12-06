@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "station": "מכון ויצמן (a108)",
   "leaders": {
     "overall": "ICON",
@@ -34,7 +34,7 @@
     },
     "IMS": {
       "status": "collecting",
-      "days": 8,
+      "days": 9,
       "min_days": 14
     }
   }
