@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "station": "מכון ויצמן (a108)",
   "leaders": {
     "overall": "IMS",
@@ -10,35 +10,35 @@
   "models": {
     "ECMWF": {
       "status": "active",
-      "days": 413,
+      "days": 414,
       "overall": 36.3,
-      "rain": 43.7,
+      "rain": 43.8,
       "temp": 41.4,
-      "wind": 10.5
+      "wind": 10.4
     },
     "GFS": {
       "status": "active",
-      "days": 415,
-      "overall": 36.9,
-      "rain": 50.6,
-      "temp": 40.5,
+      "days": 416,
+      "overall": 36.8,
+      "rain": 50.3,
+      "temp": 40.6,
       "wind": 0.0
     },
     "ICON": {
       "status": "active",
-      "days": 415,
-      "overall": 43.7,
-      "rain": 50.4,
-      "temp": 40.7,
-      "wind": 34.0
+      "days": 416,
+      "overall": 43.5,
+      "rain": 50.1,
+      "temp": 40.5,
+      "wind": 33.9
     },
     "IMS": {
       "status": "active",
-      "days": 19,
-      "rain": 65.4,
-      "temp": 43.1,
-      "wind": 17.7,
-      "overall": 48.1
+      "days": 20,
+      "rain": 66.6,
+      "temp": 41.5,
+      "wind": 17.6,
+      "overall": 48.0
     }
   }
 }
