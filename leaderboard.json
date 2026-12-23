@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "station": "מכון ויצמן (a108)",
   "leaders": {
     "overall": "IMS",
@@ -27,18 +27,18 @@
     "ICON": {
       "status": "active",
       "days": 421,
-      "overall": 43.6,
+      "overall": 43.5,
       "rain": 50.4,
-      "temp": 40.5,
+      "temp": 40.4,
       "wind": 33.5
     },
     "IMS": {
       "status": "active",
-      "days": 25,
+      "days": 26,
       "rain": 67.0,
-      "temp": 38.4,
-      "wind": 22.4,
-      "overall": 48.1
+      "temp": 38.3,
+      "wind": 20.8,
+      "overall": 47.7
     }
   }
 }
